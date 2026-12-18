@@ -57,3 +57,7 @@
 
 * 검색
 ![검색](https://github.com/jiyeon950510/newBlog/assets/122354247/feb4e06f-2982-48f2-9f11-02cacb56cb12)
+
+## Contributing
+
+Contributions are welcome. Please open an issue before proposing substantial changes and keep each contribution focused.
